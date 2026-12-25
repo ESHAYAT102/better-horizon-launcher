@@ -1,3 +1,15 @@
+# Better Horizon launcher source
+
+This repository contains the source for the Better Horizon launcher. For the
+Linux x86-64 download and installation instructions, use the
+[Better Horizon installer](https://github.com/ESHAYAT102/better-horizon#install)
+and its [release](https://github.com/ESHAYAT102/better-horizon/releases/tag/better-horizon-v0.2.27).
+The bundled Better Visuals install requires a prepared stock Horizon **v0.2.97**
+client. The Better Horizon release is version-locked and does not self-update.
+
+The upstream Horizon information below is retained for reference. Its downloads,
+platform support, account requirements and automatic updates describe upstream Horizon.
+
 <p align="center">
   <img src="docs/media/banner.webp" alt="Horizon: Minecraft: Java Edition 26.3, rewritten in Rust and checked against vanilla by more than 300 differential harnesses" width="100%">
 </p>
@@ -21,7 +33,7 @@
   <a href="#contributing"><b>Contributing</b></a>
 </p>
 
-# Horizon
+## Horizon upstream reference
 
 Horizon is Minecraft: Java Edition 26.3 rewritten in Rust: a native game that reads the same worlds, follows the same rules and generates the same terrain as the Java game, and is checked against it by more than 300 differential harnesses. You play it through a small launcher, on the files from your own copy of Minecraft. It is free, open source and unofficial.
 
