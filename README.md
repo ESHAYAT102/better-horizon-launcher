@@ -33,6 +33,8 @@ platform support, account requirements and automatic updates describe upstream H
   <a href="#contributing"><b>Contributing</b></a>
 </p>
 
+<a id="horizon"></a>
+
 ## Horizon upstream reference
 
 Horizon is Minecraft: Java Edition 26.3 rewritten in Rust: a native game that reads the same worlds, follows the same rules and generates the same terrain as the Java game, and is checked against it by more than 300 differential harnesses. You play it through a small launcher, on the files from your own copy of Minecraft. It is free, open source and unofficial.
